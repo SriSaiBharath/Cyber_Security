@@ -16,8 +16,8 @@ const SECRET_KEY = "mysecret123";
 
 // Fake users (no DB)
 const users = [
-  { id: 1, username: "admin", password: "1234" },
-  { id: 2, username: "user", password: "abcd" }
+  { id: 1, username: "admin1", password: "1234" },
+  { id: 2, username: "user1", password: "abcd" }
 ];
 
 
